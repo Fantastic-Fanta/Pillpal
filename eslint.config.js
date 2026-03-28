@@ -14,6 +14,7 @@ export default defineConfig([
         ...globals.browser,
         __GOOGLE_CLIENT_ID__: 'readonly',
         __API_URL__: 'readonly',
+        __BASE_PATH__: 'readonly',
       },
       parserOptions: {
         ecmaVersion: 'latest',
